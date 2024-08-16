@@ -66,4 +66,4 @@ Now inside your Race class you can add this
     }
 ```
 
-this is just an example, of course you can add your own logic however you look, you have full controll over it
+this is just an example, of course you can add your own logic however you want, you have full controll over it
