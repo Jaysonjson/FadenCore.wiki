@@ -33,7 +33,8 @@ Which will look like this by default
         });
 
         return dataCosmetics;
-    }```
+    }
+```
 
 For multiple Cosmetics, the addCosmetic function has a **type** value which can be used.
 ```java
