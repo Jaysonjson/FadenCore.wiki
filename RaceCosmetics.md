@@ -63,6 +63,7 @@ Now inside your Race class you can add this
         if (!ears.isEmpty()) dataCosmetics.getHead().add(ears.get(random.nextInt(types.size())).getId());
         if (!mouths.isEmpty()) dataCosmetics.getHead().add(mouths.get(random.nextInt(other_types.size())).getId());
         return dataCosmetics;
-    }```
+    }
+```
 
 this is just an example, of course you can add your own logic however you look, you have full controll over it
