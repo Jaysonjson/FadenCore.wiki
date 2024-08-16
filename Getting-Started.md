@@ -1,6 +1,6 @@
 After you have added the FadenCore implementation using the readme, you can use the FadenCores classes.
 
-Make a new class and implement FadenCoreApi or implement this interface into your Main class
+Make a new class and implement FadenCoreApi (https://github.com/Jaysonjson/FadenCore/blob/main/src/main/java/json/jayson/faden/core/FadenCoreApi.java) or implement this interface into your Main class
 
 Add 
 ```json
