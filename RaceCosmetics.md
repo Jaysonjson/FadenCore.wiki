@@ -6,7 +6,7 @@ For Races you need a RaceCosmeticPalette which then can be extended using #addCo
 RaceCosmeticPalette EXAMPLE_PALETTE = new RaceCosmeticPalette();
 EXAMPLE_PALETTE.addCosmetic("race_sub_id", "examplemod:path/to/cosmetic/my_cosmetic", RaceCosmeticSlot.HEAD, "cosmetic_id");
 ```
-**race_sub_id** is the sub_id of the Race\ **examplemod:path/to/cosmetic/my_cosmetic** will point to the model path of your model which is in `assets/examplemod/models/item/path/to/cosmetic/my_cosmetic.json` in this case\
+**race_sub_id** is the sub_id of the Race \ **examplemod:path/to/cosmetic/my_cosmetic** will point to the model path of your model which is in `assets/examplemod/models/item/path/to/cosmetic/my_cosmetic.json` in this case\
 **RaceCosmeticSlot.HEAD** will determine which FeatureRenderer it should use, think of it like Armour.\
 **cosmetic_id** will be the id used for storing/caching
 
